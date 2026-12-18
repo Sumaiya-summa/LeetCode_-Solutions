@@ -1,3 +1,5 @@
+#problem:443.String Compression
+
 class Solution:
     def compress(self, chars: list[str]) -> int:
         n=len(chars)
@@ -17,6 +19,10 @@ class Solution:
                     chars[word]=j
                     word+=1
         return word
+    
+
+#time complexity:O(n)
+#space complexity:O(1)
             
 
         
